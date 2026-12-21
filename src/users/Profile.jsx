@@ -30,7 +30,7 @@ const Profile = () => {
     const [leaveRequests, setLeaveRequests] = useState([]);
     const [loading, setLoading] = useState(false);
 
-    const {user} = useContext(AuthContext);
+    const { user } = useContext(AuthContext);
     const employeeId = user?.employee_id;
 
     const getCurrentMonth = () => {
@@ -675,8 +675,16 @@ const Profile = () => {
 
                         </div>
                     </div>
-
+                    <div>
+                        <h2 className="mb-4 text-lg font-semibold">
+                            Case Role
+                        </h2>
+                        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+                               
+                        </div>
+                    </div>
                 </div>
+
             </div>
 
 
@@ -753,7 +761,7 @@ const Profile = () => {
                                 <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
 
                                     {/* Working Days */}
-                                    {/* <div className="rounded-xl bg-base-200 p-4">
+                                    <div className="rounded-xl bg-base-200 p-4">
 
                                         <p className="text-xs text-base-content/50">
                                             Working Days
@@ -763,7 +771,7 @@ const Profile = () => {
                                             {monthlyWorkingDays}
                                         </p>
 
-                                    </div> */}
+                                    </div>
 
 
                                     {/* Leave */}
@@ -779,7 +787,20 @@ const Profile = () => {
 
                                     </div>
 
-                                     {/* Late */}
+                                    {/* Leave */}
+                                    <div className="rounded-xl bg-base-200 p-4">
+
+                                        <p className="text-xs text-base-content/50">
+                                            Leave
+                                        </p>
+
+                                        <p className="mt-1 text-2xl font-bold">
+                                            {monthlyLeaveDays}
+                                        </p>
+
+                                    </div>
+
+                                    {/* Late */}
                                     <div className="rounded-xl bg-base-200 p-4">
 
                                         <p className="text-xs text-base-content/50">
@@ -850,7 +871,7 @@ const Profile = () => {
 
                             <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
 
-                                {/* <div className="rounded-xl bg-base-200 p-4">
+                                <div className="rounded-xl bg-base-200 p-4">
                                     <p className="text-xs text-base-content/50">
                                         Working Days
                                     </p>
@@ -858,7 +879,7 @@ const Profile = () => {
                                     <p className="mt-1 text-2xl font-bold">
                                         {yearlyWorkingDays}
                                     </p>
-                                </div> */}
+                                </div>
 
                                 <div className="rounded-xl bg-base-200 p-4">
                                     <p className="text-xs text-base-content/50">
@@ -870,7 +891,7 @@ const Profile = () => {
                                     </p>
                                 </div>
 
-                                 <div className="rounded-xl bg-base-200 p-4">
+                                <div className="rounded-xl bg-base-200 p-4">
                                     <p className="text-xs text-base-content/50">
                                         Leave
                                     </p>
@@ -880,7 +901,18 @@ const Profile = () => {
                                     </p>
                                 </div>
 
-                                 <div className="rounded-xl bg-base-200 p-4">
+                                <div className="rounded-xl bg-base-200 p-4">
+                                    <p className="text-xs text-base-content/50">
+                                        Late
+                                    </p>
+
+                                    <p className="mt-1 text-2xl font-bold">
+                                        {yearlyLeaveDays}
+                                    </p>
+                                </div>
+
+
+                                <div className="rounded-xl bg-base-200 p-4">
                                     <p className="text-xs text-base-content/50">
                                         Early Leave
                                     </p>
@@ -921,12 +953,12 @@ const Profile = () => {
             {/* ==================================================
                 ATTENDANCE HISTORY
             ================================================== */}
-           
+
 
             {/* ==================================================
                 LEAVE HISTORY
             ================================================== */}
-            
+
 
             {/* ==================================================
                 APPLY LEAVE DAISYUI MODAL

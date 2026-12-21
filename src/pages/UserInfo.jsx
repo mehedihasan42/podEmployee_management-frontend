@@ -520,7 +520,7 @@ const UserInfo = () => {
             confirmButtonColor: "#3085d6",
             cancelButtonColor: "#d33",
             confirmButtonText: "Yes, delete it!"
-        }).then(async(result) => {
+        }).then(async (result) => {
             if (result.isConfirmed) {
                 const response = await api.delete(
                     `api/delete/employee/${employeeId}/`
@@ -856,7 +856,7 @@ const UserInfo = () => {
                                     <div className="rounded-xl bg-base-200 p-4">
 
                                         <p className="text-xs text-base-content/50">
-                                            Leave
+                                            Absent
                                         </p>
 
                                         <p className="mt-1 text-2xl font-bold">
@@ -865,6 +865,18 @@ const UserInfo = () => {
 
                                     </div>
 
+                                    {/* Leave */}
+                                    <div className="rounded-xl bg-base-200 p-4">
+
+                                        <p className="text-xs text-base-content/50">
+                                            Leave
+                                        </p>
+
+                                        <p className="mt-1 text-2xl font-bold">
+                                            {monthlyLeaveDays}
+                                        </p>
+
+                                    </div>
 
                                     {/* Late */}
                                     <div className="rounded-xl bg-base-200 p-4">
@@ -879,6 +891,17 @@ const UserInfo = () => {
 
                                     </div>
 
+                                    <div className="rounded-xl bg-base-200 p-4">
+
+                                        <p className="text-xs text-base-content/50">
+                                            Early Leave
+                                        </p>
+
+                                        <p className="mt-1 text-2xl font-bold">
+                                            {monthlyLeaveDays}
+                                        </p>
+
+                                    </div>
 
                                     {/* Attendance */}
                                     <div className="rounded-xl bg-base-200 p-4">
@@ -938,6 +961,16 @@ const UserInfo = () => {
 
                                 <div className="rounded-xl bg-base-200 p-4">
                                     <p className="text-xs text-base-content/50">
+                                        Absent
+                                    </p>
+
+                                    <p className="mt-1 text-2xl font-bold">
+                                        {yearlyLeaveDays}
+                                    </p>
+                                </div>
+
+                                <div className="rounded-xl bg-base-200 p-4">
+                                    <p className="text-xs text-base-content/50">
                                         Leave
                                     </p>
 
@@ -948,13 +981,34 @@ const UserInfo = () => {
 
                                 <div className="rounded-xl bg-base-200 p-4">
                                     <p className="text-xs text-base-content/50">
-                                        Present
+                                        Late
                                     </p>
 
                                     <p className="mt-1 text-2xl font-bold">
-                                        154
+                                        {yearlyLeaveDays}
                                     </p>
                                 </div>
+
+
+                                <div className="rounded-xl bg-base-200 p-4">
+                                    <p className="text-xs text-base-content/50">
+                                        Early Leave
+                                    </p>
+
+                                    <p className="mt-1 text-2xl font-bold">
+                                        {yearlyLeaveDays}
+                                    </p>
+                                </div>
+
+                                {/* <div className="rounded-xl bg-base-200 p-4">
+                                               <p className="text-xs text-base-content/50">
+                                                   Present
+                                               </p>
+           
+                                               <p className="mt-1 text-2xl font-bold">
+                                                   154
+                                               </p>
+                                           </div> */}
 
                                 <div className="rounded-xl bg-base-200 p-4">
                                     <p className="text-xs text-base-content/50">
@@ -973,7 +1027,6 @@ const UserInfo = () => {
 
                 </div>
             </div>
-
             {/* ==================================================
                 ATTENDANCE HISTORY
             ================================================== */}
