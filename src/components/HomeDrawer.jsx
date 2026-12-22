@@ -29,6 +29,7 @@ const HomeDrawer = () => {
                                 <li><Link to="/">Dashboard</Link></li>
                                 <li><Link to="/employees">Employees</Link></li>
                                 <li><Link to="/attendance">Attendance</Link></li>
+                                <li><Link to={`/performance/${user?.id}`}>Performance</Link></li>
                                 <li><Link to="/leave">Leave</Link></li>
                                 <div className="divider" />
                             </>

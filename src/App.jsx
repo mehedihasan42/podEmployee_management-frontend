@@ -19,6 +19,7 @@ import PrivateRoute from './routes/PrivateRoute'
 import LeaveRequestToSubstitute from './users/LeaveRequestToSubstitute'
 import ChangePass from './users/ChangePass'
 import AdminRouter from './routes/AdminRouter'
+import PerformancePage from './pages/PerformancePage'
 
 const router = createBrowserRouter([
   { path: "login", Component: Login },
@@ -35,6 +36,7 @@ const router = createBrowserRouter([
           { path: "leave", Component: Leave },
           { path: "payroll", Component: Payroll },
           { path: "userInfo", Component: UserInfo },
+          { path: "/performance/:employeeId", Component: PerformancePage },
           {
             path: "/userInfo/:employeeId",
             Component: UserInfo,
@@ -56,7 +58,6 @@ const router = createBrowserRouter([
           { path: "user/leave", Component: UserLeave },
           { path: "user/changePassword", Component: ChangePass },
           { path: "user/leaveRequestToSubstitute", Component: LeaveRequestToSubstitute },
-
           {
             path: "/userInfo/:employeeId",
             Component: UserInfo,
